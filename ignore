@@ -1,0 +1,15 @@
+**/.claude/settings.local.json
+**/.claude/worktrees/
+*.local.*
+*.swo
+*.swp
+*~
+.AppleDouble
+.DS_Store
+.LSOverride
+._*
+.mise.*.local.toml
+.mise.local.toml
+Icon[]
+Session.vim
+Sessionx.vim
